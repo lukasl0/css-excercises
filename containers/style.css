@@ -41,3 +41,39 @@ div .child {
   font-size: 22px;
   font-weight: 800;
 }
+
+
+
+.container {
+  margin: 100px;
+  padding: 20px;
+  border-top: 5px dotted green;
+  border-right: 1px solid black;
+  border-bottom: 20px double rgb(23 45 145);
+}
+
+.box {
+  padding: 50px;
+  background-color: lightgray;
+  border: 1px solid #333333;
+  border-top-style: dotted;
+  border-right-width: 20px;
+  border-bottom-color: hotpink;
+}
+
+h2 {
+  margin: 0 0 50px 0;
+  display: inline-block;
+  background-color: blue;
+}
+
+p {
+  margin: 10px 0 0 0;
+}
+
+
+
+
+
+
+}
